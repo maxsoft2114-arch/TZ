@@ -1,0 +1,17 @@
+{
+  "itemGroup.tz": "ТЗ",
+  "container.tz.smart_table": "ТЗ: Верстак",
+  "block.tz.block_1": "ТЗ1",
+  "block.tz.block_2": "ТЗ2",
+  "block.tz.block_3": "ТЗ3",
+  "block.tz.block_4": "ТЗ4",
+  "block.tz.block_5": "ТЗ5",
+  "block.tz.block_6": "ТЗ6",
+  "block.tz.block_7": "ТЗ7",
+  "block.tz.block_8": "ТЗ8",
+  "block.tz.block_9": "ТЗ9",
+  "block.tz.block_10": "ТЗ10",
+  "block.tz.smart_crafting_table": "ТЗ: Верстак",
+  "item.tz.placeholder_item_1": "Предмет-заглушка 1",
+  "item.tz.placeholder_item_2": "Предмет-заглушка 2"
+}

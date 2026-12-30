@@ -1,0 +1,17 @@
+{
+  "itemGroup.tz": "TZ",
+  "container.tz.smart_table": "TZ Crafting Table",
+  "block.tz.block_1": "TZ1",
+  "block.tz.block_2": "TZ2",
+  "block.tz.block_3": "TZ3",
+  "block.tz.block_4": "TZ4",
+  "block.tz.block_5": "TZ5",
+  "block.tz.block_6": "TZ6",
+  "block.tz.block_7": "TZ7",
+  "block.tz.block_8": "TZ8",
+  "block.tz.block_9": "TZ9",
+  "block.tz.block_10": "TZ10",
+  "block.tz.smart_crafting_table": "TZ Crafting Table",
+  "item.tz.placeholder_item_1": "Placeholder Item 1",
+  "item.tz.placeholder_item_2": "Placeholder Item 2"
+}
